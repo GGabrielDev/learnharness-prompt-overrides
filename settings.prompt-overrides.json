@@ -1,0 +1,27 @@
+{
+	"agent": {
+		"prompts": {
+			"shared/20-question-tools.md": true,
+			"teacher/30-question-principles.md": true,
+			"teacher/28-predictions.md": true,
+			"teacher/05-method.md": true,
+			"teacher/10-planning.md": true,
+			"teacher/20-teaching.md": true,
+			"shared/25-confidence.md": true,
+			"prober/10-probe-doctrine.md": true,
+			"practice/10-doctrine.md": true,
+			"practice/00-base.md": true,
+			"shared/10-voice.md": true,
+			"shared/15-accuracy.md": true,
+			"shared/16-mental-model.md": true,
+			"shared/17-learning-evidence.md": true,
+			"shared/18-saved-session-evidence.md": true,
+			"shared/30-learner-files.md": true,
+			"shared/35-side-conversations.md": true,
+			"shared/40-formatting.md": true,
+			"teacher/40-jobs.md": true,
+			"teacher/50-demos.md": true,
+			"teacher/55-images.md": true
+		}
+	}
+}
