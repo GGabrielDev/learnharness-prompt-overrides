@@ -10,7 +10,15 @@ That collection is based on the research paper:
 
 > Clark, Martin, and Mahowald (2026), *Why is AI-generated language so hard to understand?* — [arXiv:2610.29162](https://arxiv.org/abs/2610.29162)
 
-The **teacher** and **question** prompts also include additional overrides designed to create better multiple-choice questions by **modifying the correct answer** into plausible distractors, rather than creating wrong answers from scratch.
+### Personal addition: generating distractors by modifying the correct answer
+
+**Personal addition by Gabriel Ramos ([@GGabrielDev](https://github.com/GGabrielDev)):** the **teacher** and **question** prompts include additional override rules designed to create better multiple-choice questions by **modifying the correct answer** into plausible distractors rather than inventing wrong answers from scratch.
+
+The pre-modification backup of the overrides (taken on 2026-12-26, before the current rewrite) did not yet contain this rule. In that backup, `shared/20-question-tools.md` asked the model to "Generate 6–8 candidate distractors internally" from separate learner errors and then choose three; it never required deriving an option from the correct answer. The current version adds:
+
+> **Build distractors by mutating the correct claim toward a specific misconception, not by padding or parodying it.**
+
+The surrounding selection rules were tightened to keep all options symmetrical (plain claims, same structure, level of detail, tone, length, and symmetric formatting, with no asymmetric bolding). The teacher check and prediction prompts (`teacher/30-question-principles.md` and `teacher/28-predictions.md`) route multiple-choice authoring through that shared question-tool gate, so the mutation rule applies to both teaching checks and predictions. This change is part of this repository's personal additions on top of the base collection, not part of the upstream LearnHarness defaults or the pre-modification backup.
 
 The prompt files are overrides for the modular prompt segments shipped with LearnHarness. LearnHarness itself is licensed under AGPL-3.0; this repository includes that license in [`LICENSE`](LICENSE).
 
